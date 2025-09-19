@@ -1,0 +1,7 @@
+{
+  "name": "gemini-ia-projecao-vendas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

@@ -1,0 +1,29 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Projeção de Vendas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Prejeção de Vendas</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-button (click)="projetarVendas()">Gerar Projeção de Vendas</ion-button>
+  
+
+  <ion-list>
+    <ion-item>
+      <ion-label position="floating">Meta de Vendas Anual</ion-label>
+      <ion-input [(ngModel)]="meta" />
+    </ion-item>
+    @for(v of vendas_projetadas;track v){
+      <ion-item>
+        <ion-label>{{ v.mes }}</ion-label>
+        <ion-text>{{ v.valor }}</ion-text>
+      </ion-item>
+    }
+  </ion-list>
+</ion-content>
